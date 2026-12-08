@@ -4,3 +4,4 @@ Let's sequence Blippi's genome.
 Last week of the semester. Let's goooooo!
 I added this line on the cluster.
 I added this line on GitHub.
+HI CLASS!!
